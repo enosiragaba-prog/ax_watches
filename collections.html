@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Watch Collections | AX Watches</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<header class="header">
+  <a href="index.html" class="logo">AX<span>WATCHES</span></a>
+  <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a class="active" href="collections.html">Collections</a>
+    <a href="about.html">Our Story</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <a href="contact.html" class="header-cta">CONTACT US</a>
+</header>
+
+<section class="page-banner">
+  <p class="eyebrow">THE AX COLLECTION</p>
+  <h1>FIND YOUR <span>TIMEPIECE.</span></h1>
+  <p>Explore designs selected for elegance, character and everyday style.</p>
+</section>
+
+<main class="section">
+  <div class="catalogue-intro">
+    <div>
+      <p class="eyebrow">OUR WATCHES</p>
+      <h2>THE COLLECTION</h2>
+    </div>
+    <p>Discover watches for work, special occasions and everyday wear.</p>
+  </div>
+
+  <div class="catalogue-toolbar">
+    <input type="search" id="watchSearch" placeholder="Search for a watch...">
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All Watches</button>
+      <button class="filter-btn" data-filter="classic">Classic</button>
+      <button class="filter-btn" data-filter="modern">Modern</button>
+      <button class="filter-btn" data-filter="sport">Sport</button>
+      <button class="filter-btn" data-filter="luxury">Premium</button>
+    </div>
+  </div>
+
+  <div class="product-grid catalogue-grid" id="watchGrid">
+
+    <article class="product-card" data-category="classic" data-name="Heritage Silver">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=900&q=85" alt="Silver classic watch">
+        <span class="product-tag">CLASSIC</span>
+      </div>
+      <div class="product-info">
+        <p class="product-category">CLASSIC COLLECTION</p>
+        <h3>Heritage Silver</h3>
+        <p class="product-description">An understated design for a refined look.</p>
+        <p class="price">UGX 450,000</p>
+        <a href="contact.html" class="product-link">MAKE AN ENQUIRY →</a>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="modern" data-name="Urban Minimal">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=85" alt="Minimal wristwatch">
+        <span class="product-tag">POPULAR</span>
+      </div>
+      <div class="product-info">
+        <p class="product-category">MODERN COLLECTION</p>
+        <h3>Urban Minimal</h3>
+        <p class="product-description">Clean styling for everyday occasions.</p>
+        <p class="price">UGX 320,000</p>
+        <a href="contact.html" class="product-link">MAKE AN ENQUIRY →</a>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="luxury" data-name="Executive Black">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1524592094714-0f0654e20314?auto=format&fit=crop&w=900&q=85" alt="Dark premium wristwatch">
+        <span class="product-tag">PREMIUM</span>
+      </div>
+      <div class="product-info">
+        <p class="product-category">PREMIUM COLLECTION</p>
+        <h3>Executive Black</h3>
+        <p class="product-description">A confident look with a dark finish.</p>
+        <p class="price">UGX 580,000</p>
+        <a href="contact.html" class="product-link">MAKE AN ENQUIRY →</a>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="sport" data-name="Active Chronograph">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=900&q=85" alt="Sport style wristwatch">
+        <span class="product-tag">SPORT</span>
+      </div>
+      <div class="product-info">
+        <p class="product-category">SPORT COLLECTION</p>
+        <h3>Active Chronograph</h3>
+        <p class="product-description">A bold look inspired by active lifestyles.</p>
+        <p class="price">UGX 390,000</p>
+        <a href="contact.html" class="product-link">MAKE AN ENQUIRY →</a>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="classic" data-name="Golden Heritage">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1547996160-81dfa63595aa?auto=format&fit=crop&w=900&q=85" alt="Gold tone wristwatch">
+        <span class="product-tag">CLASSIC</span>
+      </div>
+      <div class="product-info">
+        <p class="product-category">CLASSIC COLLECTION</p>
+        <h3>Golden Heritage</h3>
+        <p class="product-description">Warm metallic tones with timeless appeal.</p>
+        <p class="price">UGX 520,000</p>
+        <a href="contact.html" class="product-link">MAKE AN ENQUIRY →</a>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="modern" data-name="Midnight Blue">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1434056886845-dac89ffe9b56?auto=format&fit=crop&w=900&q=85" alt="Blue dial watch">
+        <span class="product-tag">MODERN</span>
+      </div>
+      <div class="product-info">
+        <p class="product-category">MODERN COLLECTION</p>
+        <h3>Midnight Blue</h3>
+        <p class="product-description">A contemporary style with a striking dial.</p>
+        <p class="price">UGX 410,000</p>
+        <a href="contact.html" class="product-link">MAKE AN ENQUIRY →</a>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="luxury" data-name="Royal Gold">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1614164185128-e4ec99c436d7?auto=format&fit=crop&w=900&q=85" alt="Luxury gold wristwatch">
+        <span class="product-tag">PREMIUM</span>
+      </div>
+      <div class="product-info">
+        <p class="product-category">PREMIUM COLLECTION</p>
+        <h3>Royal Gold</h3>
+        <p class="product-description">A statement design for special occasions.</p>
+        <p class="price">UGX 750,000</p>
+        <a href="contact.html" class="product-link">MAKE AN ENQUIRY →</a>
+      </div>
+    </article>
+
+    <article class="product-card" data-category="sport" data-name="Explorer Sport">
+      <div class="product-image">
+        <img src="https://images.unsplash.com/photo-1526045431048-f857369baa09?auto=format&fit=crop&w=900&q=85" alt="Sport wristwatch">
+        <span class="product-tag">SPORT</span>
+      </div>
+      <div class="product-info">
+        <p class="product-category">SPORT COLLECTION</p>
+        <h3>Explorer Sport</h3>
+        <p class="product-description">A versatile look for everyday adventures.</p>
+        <p class="price">UGX 350,000</p>
+        <a href="contact.html" class="product-link">MAKE AN ENQUIRY →</a>
+      </div>
+    </article>
+
+  </div>
+
+  <p id="noResults" class="no-results" hidden>No watches match your search.</p>
+
+  <p class="price-note">
+    All prices are illustrative catalogue prices in Ugandan Shillings (UGX).
+    Contact AX Watches to confirm actual stock, model details and prices.
+  </p>
+</main>
+
+<footer class="footer">
+  <a href="index.html" class="logo">AX<span>WATCHES</span></a>
+  <p>Every second deserves style.</p>
+  <div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="about.html">Our Story</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+  </div>
+  <p class="copyright">© 2026 AX Watches. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
